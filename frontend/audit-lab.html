@@ -40,6 +40,9 @@
         </form>
         <p id="review-status" role="status"></p>
         <ul id="reviews"></ul>
+        <p id="withdraw-status" role="status"></p>
+        <div id="withdraw-result" aria-live="polite"></div>
+        <p class="hint">每笔已通过的复核都可以在上方列表中“撤回批准”；撤回后该笔不能再签发新报告，已生效的报告不作废。同一登记编号下的多笔不同复核各自独立签发。</p>
       </section>
       <section id="reports" aria-labelledby="reports-heading">
         <h2 id="reports-heading">审计签发</h2>
@@ -49,6 +52,7 @@
         </form>
         <p id="publish-status" role="status"></p>
         <ul id="report-list"></ul>
+        <p class="hint">同一笔复核在多个标签页重复签发（含刷新后再次签发）只产生一个有效报告编号，后返回的页面查到的是同一份凭据。</p>
       </section>
     </main>
     <script type="module" src="./audit-lab/main.js"></script>

@@ -13,3 +13,44 @@ caption { text-align: left; font-weight: 600; }
 th, td { border-bottom: 1px solid #e4ebf4; padding: 0.4rem; overflow-wrap: anywhere; }
 td:nth-child(n+3) { font-variant-numeric: tabular-nums; }
 [role="status"] { min-height: 1.5em; }
+.hint { color: #5a6b80; font-size: 0.875rem; margin: 0.6rem 0 0; }
+.empty-hint { color: #7a8aa0; list-style: none; }
+
+/* 取证结果标题 */
+.evidence-title { display: block; margin-bottom: 0.25rem; }
+#result ul { margin: 0.25rem 0 0; padding-left: 1.25rem; }
+
+/* 复核列表行 */
+#reviews, #report-list { list-style: none; margin: 0.75rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.review-row, .report-row { border: 1px solid #e1e8f2; border-radius: 0.55rem; padding: 0.65rem 0.8rem; background: #fbfdff; }
+.review-head, .report-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.review-core, .report-core { font-weight: 600; }
+.review-meta, .report-meta { margin-top: 0.25rem; color: #5a6b80; font-size: 0.85rem; overflow-wrap: anywhere; }
+.review-actions { margin-top: 0.5rem; }
+.withdraw-button { background: #fff; color: #a3322b; border: 1px solid #d98b85; padding: 0.25rem 0.7rem; font-size: 0.875rem; }
+.withdraw-button:hover:not(:disabled) { background: #fdeeec; }
+
+/* 性质 / 状态徽标 */
+.badge { display: inline-block; border-radius: 999px; padding: 0.05rem 0.6rem; font-size: 0.78rem; line-height: 1.5; border: 1px solid transparent; white-space: nowrap; }
+.badge-nature.nature-live-graph { background: #e7f1ff; color: #17498d; border-color: #b9d4f5; }
+.badge-nature.nature-transferred { background: #e9f7ef; color: #1d6b3c; border-color: #b7e2c6; }
+.badge-nature.nature-zero-revisit { background: #f1f3f6; color: #55627a; border-color: #d6dde8; }
+.badge-nature.nature-unknown { background: #f1f3f6; color: #55627a; border-color: #d6dde8; }
+.badge-approved, .badge-valid { background: #e9f7ef; color: #1d6b3c; border-color: #b7e2c6; }
+.badge-overlimit { background: #fdf0e7; color: #9a4a12; border-color: #f0cdb0; }
+.badge-withdrawn { background: #fdeeec; color: #a3322b; border-color: #ecc4c0; }
+
+.receipt-id { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85em; background: #eef3fa; border-radius: 0.3rem; padding: 0.05rem 0.35rem; }
+.report-row.just-issued { border-color: #2f7d4f; box-shadow: 0 0 0 2px rgba(47, 125, 79, 0.18); }
+
+/* 撤回结果卡 */
+#withdraw-result { margin-top: 0.5rem; }
+.outcome-card { border-radius: 0.6rem; padding: 0.7rem 0.9rem; border: 1px solid; margin-top: 0.4rem; }
+.outcome-heading { margin: 0 0 0.3rem; font-weight: 700; }
+.outcome-body { margin: 0.25rem 0; font-size: 0.92rem; }
+.outcome-completed { background: #f1f9f4; border-color: #b7e2c6; }
+.outcome-completed .outcome-heading { color: #1d6b3c; }
+.outcome-sibling { background: #eef5ff; border-color: #b9d4f5; }
+.outcome-sibling .outcome-heading { color: #17498d; }
+.outcome-released { background: #f6f7f9; border-color: #d6dde8; }
+.outcome-released .outcome-heading { color: #44506a; }
